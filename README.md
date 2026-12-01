@@ -62,8 +62,14 @@
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yavuzselimtrk&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=tr"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yavuzselimtrk&layout=compact&theme=tokyonight&hide_border=true&locale=tr"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yavuzselimtrk&theme=tokyonight" width="100%"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yavuzselimtrk&theme=tokyonight" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yavuzselimtrk&theme=tokyonight" width="49%"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yavuzselimtrk&theme=tokyonight&hide_border=true&locale=tr"/>
 </p>
 
 ---
